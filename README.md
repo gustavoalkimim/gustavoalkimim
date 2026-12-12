@@ -210,7 +210,6 @@ Everyone plays the same game together. If two people move at the same time, the 
 1. ⬆️ Pushed 1 commit to [gustavoalkimim/Lab3_DIW](https://github.com/gustavoalkimim/Lab3_DIW) · 01/12
 2. ⬆️ Pushed 1 commit to [gustavoalkimim/Portifolio](https://github.com/gustavoalkimim/Portifolio) · 24/11
 3. 🌿 Created branch `xbox-portifolio` in [gustavoalkimim/Portifolio](https://github.com/gustavoalkimim/Portifolio) · 18/11
-4. 🌿 Created branch `main` in [gustavoalkimim/Prova_de_DIW_2](https://github.com/gustavoalkimim/Prova_de_DIW_2) · 10/11
 <!--END_SECTION:activity-->
 
 </details>
