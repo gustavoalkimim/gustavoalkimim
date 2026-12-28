@@ -171,6 +171,24 @@
    "best_pipes": 278.7,
    "mean_pipes": 120.16,
    "at": "2026-12-21T19:41:04Z"
+  },
+  {
+   "generation": 19,
+   "best": 314612.0,
+   "mean": 125772.4,
+   "median": 131850.7,
+   "best_pipes": 296.7,
+   "mean_pipes": 117.86,
+   "at": "2026-12-28T20:38:22Z"
+  },
+  {
+   "generation": 20,
+   "best": 373403.7,
+   "mean": 133981.7,
+   "median": 132564.7,
+   "best_pipes": 353.0,
+   "mean_pipes": 125.61,
+   "at": "2026-12-28T20:38:22Z"
   }
  ]
 }
