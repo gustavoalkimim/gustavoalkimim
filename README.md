@@ -207,7 +207,7 @@ Everyone plays the same game together. If two people move at the same time, the 
 > Auto-updated every 6 hours via GitHub Actions.
 
 <!--START_SECTION:activity-->
-1. ⬆️ Pushed 1 commit to [gustavoalkimim/Lab3_DIW](https://github.com/gustavoalkimim/Lab3_DIW) · 01/12
+_No recent public activity._
 <!--END_SECTION:activity-->
 
 </details>
